@@ -1,0 +1,1 @@
+Bu doyda ozeldir.
