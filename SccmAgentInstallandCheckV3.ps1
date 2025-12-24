@@ -48,9 +48,13 @@ function download-file {
     
         [Parameter(Mandatory = $true)]
         [string]$file,
-        [string]$url= "https://intunefuncdotnet8.azurewebsites.net/api/DownloadBlobFile?code=omRfWwiml7Zec-O1pSXkuWnaoc57qedXOKbKuwodgQALAzFumZWOvw==&fileName="
+        [string]$url= ""
         
         )  
+    $functionkey=""
+
+    $url = "https://intunefuncdotnet8.azurewebsites.net/api/DownloadBlobFile?code=$functionkey=$filename"  
+
     $Url = $url + $file
 
     $downloadPath = Join-Path -Path  $mydir -ChildPath $file

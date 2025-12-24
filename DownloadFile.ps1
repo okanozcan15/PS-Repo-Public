@@ -4,7 +4,9 @@ $Destination="C:\SccmInstall"
 
 $fileName="SccmAgentInstallandCheckV3.ps1"    
 
-$url = "https://intunefuncdotnet8.azurewebsites.net/api/DownloadBlobFile?code=omRfWwiml7Zec-O1pSXkuWnaoc57qedXOKbKuwodgQALAzFumZWOvw==&fileName=$filename"  
+$functionkey=""
+
+$url = "https://intunefuncdotnet8.azurewebsites.net/api/DownloadBlobFile?code=$functionkey=$filename"  
 
 $output = Join-Path -Path $Destination -ChildPath $FileName
 
