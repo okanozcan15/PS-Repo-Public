@@ -48,11 +48,10 @@ function download-file {
     
         [Parameter(Mandatory = $true)]
         [string]$file,
-        [string]$url= ""
+        [string]$url= "https://example.abc.net/Download/$filename"
         
         )  
 
-    $url = "https://example.trdomain.net/Download/$filename"  
 
     $Url = $url + $file
 
@@ -118,7 +117,7 @@ function upload-file {
     [Parameter(Mandatory = $true)]
     [string]$file)       
 
-    $url = "https://intunefuncdotnet8.azurewebsites.net/api/UploadBlobLogFile?code=71VzcSOM3yIqnsaqBjTA72SeOKRCDrHx_L-bsfLcTiwFAzFu8JjtvQ%3D%3D"
+    $url = "https://example.abc.net/Download/$filename"
 
 
     $fileuploadPath = Join-Path -Path  $mydir -ChildPath $file
