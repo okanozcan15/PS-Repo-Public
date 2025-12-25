@@ -51,9 +51,8 @@ function download-file {
         [string]$url= ""
         
         )  
-    $functionkey=""
 
-    $url = "https://intunefuncdotnet8.azurewebsites.net/api/DownloadBlobFile?code=$functionkey=$filename"  
+    $url = "https://example.trdomain.net/Download/$filename"  
 
     $Url = $url + $file
 
